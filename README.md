@@ -1,4 +1,4 @@
-# Pexels (pexels)
+# Pexels
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,59 +66,121 @@
 
 Give your users access to the entire Pexels photo and video library without leaving your app or website. The Pexels API is free and seamlessly integrates with just a few lines of code.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/pexels/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/pexels/refs/heads/main/apis.yml)
+**Areas:** Photos · Stock Media · Video
 
-## Scope
+## Pexels on APIs.io
 
-- **Type:** Index
+Everything profiled for Pexels is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pexels/](https://apis.io/providers/pexels/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (3)
 
-- Photos
-- Stock Media
-- Videos
+- [Pexels Collections API](https://apis.io/apis/pexels/pexels-collections-api/) — Browse featured and user-owned collections.
+- [Pexels Photos API](https://apis.io/apis/pexels/pexels-photos-api/) — Search, browse, and retrieve photos.
+- [Pexels Videos API](https://apis.io/apis/pexels/pexels-videos-api/) — Search, browse, and retrieve videos.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-03-16
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Pexels API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-Free image and video API providing access to Pexels photo and video library for integration into applications.
+- [Pexels Agentic Access](https://apis.io/agentic-access/pexels/pexels-agentic-access/)
 
-- **Human URL:** [https://www.pexels.com/api/](https://www.pexels.com/api/)
-- **Base URL:** `https://api.pexels.com/v1`
+#### Collections (4)
 
-#### Tags
+Postman and Open Collection request collections.
 
-- Photos
-- Stock Media
-- Videos
+- [Pexels API](https://apis.io/collections/pexels/open-pexels/)
+- [Pexels Collections API](https://apis.io/collections/pexels/open-pexels-collections-api/)
+- [Pexels Collections Photos API](https://apis.io/collections/pexels/open-pexels-photos-api/)
+- [Pexels Collections Videos API](https://apis.io/collections/pexels/open-pexels-videos-api/)
 
-#### Properties
+#### Security (2)
 
-- [Documentation](https://www.pexels.com/api/documentation/)
-- [Getting Started](https://www.pexels.com/api/)
-- [Authentication](https://www.pexels.com/api/documentation/#authorization)
-- [OpenAPI](openapi/pexels-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/pexels.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pexels.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Authentication, trust centre, and vulnerability disclosure.
 
-## Common Properties
+- [Pexels Authentication](https://apis.io/security/pexels/pexels-authentication/)
+- [Pexels Domain Security](https://apis.io/security/pexels/pexels-domain-security/)
 
-- [GitHub Organization](https://github.com/pexels)
-- [LinkedIn](https://www.linkedin.com/company/pexels)
-- [Portal](https://www.pexels.com/api/)
-- [Documentation](https://www.pexels.com/api/documentation/)
-- [Sign Up](https://www.pexels.com/api/)
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Pexels Plans Pricing](https://apis.io/plans/pexels/pexels-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Pexels Rate Limits](https://apis.io/rate-limits/pexels/pexels-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Pexels Finops](https://apis.io/finops/pexels/pexels-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.pexels.com/)
-- [Terms of Service](https://www.pexels.com/terms-of-service/)
-- [Privacy Policy](https://www.pexels.com/privacy-policy/)
+- [Documentation](https://www.pexels.com/api/documentation/)
+- [Terms of service](https://www.pexels.com/terms-of-service/)
+- [Privacy policy](https://www.pexels.com/privacy-policy/)
+- [GitHub](https://github.com/pexels)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 36.1** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 49.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 42.1 |
+
+**Agent readiness 20.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pexels/](https://apis.io/providers/pexels/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Pexels: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/pexels/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
