@@ -97,6 +97,20 @@ Postman and Open Collection request collections.
 - [Pexels Collections Photos API](https://apis.io/collections/pexels/open-pexels-photos-api/)
 - [Pexels Collections Videos API](https://apis.io/collections/pexels/open-pexels-videos-api/)
 
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Pexels Collections Api Phrasing Overlay](https://apis.io/overlays/pexels/pexels-collections-api-phrasing-overlay/)
+- [Pexels Photos Api Phrasing Overlay](https://apis.io/overlays/pexels/pexels-photos-api-phrasing-overlay/)
+- [Pexels Videos Api Phrasing Overlay](https://apis.io/overlays/pexels/pexels-videos-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Pexels API Rules](https://apis.io/rules/pexels/pexels-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -134,18 +148,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 36.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
-| Contract quality | 49.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 55.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 42.9 |
-| Access clarity | 42.1 |
+| Access clarity | 48.9 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 22.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,8 +182,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pexels/](https://apis.io/providers/pexels/).
 
